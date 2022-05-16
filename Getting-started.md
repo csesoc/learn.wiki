@@ -42,4 +42,10 @@ to rebuild the search index. A success message will appear. Reload the page to l
 ## Writing new content
 CSESoc Learn uses Markdown syntax for authoring content. For a quick reference to the syntax, look [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
+## Working with Git, Contentlayer, Stitches and the design system
+This is enough to get started developing for CSESoc Learn.
+- Working with Git: Read [Git in 5 Minutes](https://classic.scottr.org/presentations/git-in-5-minutes/) and the [GitLab Git tutorial](https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html). If you want to make a change, create a new branch, commit your changes there, then create a pull request before merging (this can be done on GitHub web, a pop-up will appear, but the GitHub CLI is recommended for ease of use).
+- Contentlayer: Have a look at the [Getting Started](https://www.contentlayer.dev/docs/getting-started) and read the CSESoc Learn code, in particular [`Articles.tsx`](https://github.com/csesoc/learning-platform/blob/main/pages/articles.tsx). As seen, working with content is as easy as importing and mapping things out using the usual methods you would for working with fetched API data.
+- Stitches: Read through the [Stitches documentation](https://stitches.dev/docs/introduction) and have a close look at the [example CSESoc Learn tutorial](https://stitches.dev/docs/introduction) + the CSESoc Learn code. In particular, look at [Overriding Styles](https://stitches.dev/docs/overriding-styles).
+- Design System: The provided components are sufficient for composing a page. Have a look at the code to get a feel for how the components work, in particular the index and articles pages. More documentation will be written later.
 
