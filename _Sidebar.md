@@ -2,7 +2,7 @@
 
 ## Overview
 - [Introduction](https://github.com/csesoc/learning-platform/wiki/Introduction)
-- Getting started
+- [Getting started](https://github.com/csesoc/learning-platform/wiki/Getting-started)
 - Architecture
 
 ## Process
