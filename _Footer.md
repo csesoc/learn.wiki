@@ -1,1 +1,1 @@
-Made with ❤️  by CSESoc Education.
+Made with ❤️ by CSESoc Education.
