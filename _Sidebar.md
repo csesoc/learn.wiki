@@ -1,13 +1,11 @@
 ## CSESoc Learn
 
 ### Overview
----
 - Introduction
 - Getting started
 - Architecture
 
 ### Process
----
 - Values
 - Introduction to Git
 - Git workflow
@@ -15,7 +13,6 @@
 - Styling with Stitches
 
 ### Design System
----
 - Introduction
 - Cheatsheet
 - Components
