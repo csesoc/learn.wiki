@@ -3,7 +3,7 @@ To run and develop CSESoc Learn locally, you'll need the following installed:
 - [Node.js](https://nodejs.dev/download/package-manager)
 - [Yarn](https://yarnpkg.com/getting-started/install)
 - [Rust](https://www.rust-lang.org/tools/install)
-- [GitHub CLI](https://cli.github.com/) is strongly recommended to make working with Git easier
+- [GitHub CLI](https://cli.github.com/) - _optional but strongly recommended to make working with Git easier_
 
 ## Getting started
 ### 1. Clone the repo
