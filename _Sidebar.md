@@ -1,18 +1,18 @@
-## CSESoc Learn
+# CSESoc Learn
 
-### Overview
+## Overview
 - Introduction
 - Getting started
 - Architecture
 
-### Process
+## Process
 - Values
 - Introduction to Git
 - Git workflow
 - Working with Contentlayer
 - Styling with Stitches
 
-### Design System
+## Design System
 - Introduction
 - Cheatsheet
 - Components
