@@ -1,0 +1,32 @@
+## CSESoc Learn
+
+### Overview
+---
+- Introduction
+- Getting started
+- Architecture
+
+### Process
+---
+- Values
+- Introduction to Git
+- Git workflow
+- Working with Contentlayer
+- Styling with Stitches
+
+### Design System
+---
+- Introduction
+- Cheatsheet
+- Components
+  - Box
+  - Button
+  - Card
+  - Flex
+  - Icon Button
+  - Logo
+  - Tag
+  - Text
+  - Version Badge
+
+
