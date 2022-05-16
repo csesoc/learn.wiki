@@ -1,6 +1,6 @@
 CSESoc Learn is an interactive platform delivering educational content including articles, tutorials, videos and more.
 
-## Vision
+## Vision ⚡️
 
 CSESoc is where students gather to socialise and extend their technical knowledge outside the classroom. Educational content has previously been delivered via workshops. However, this limits people who're uncomfortable with holding workshops, or want to contribute in other formats, from contributing.
 
@@ -10,7 +10,7 @@ CSESoc Learn empowers students from various backgrounds to contribute to the wid
 
 CSESoc Learn also focuses strongly on delightful UI/UX, driving engagement and raising the bar for learning experiences at CSESoc.
 
-## Features
+## Features 🎨
 ### Support for a wide variety of content types via Contentlayer
 Contentlayer transforms content on CSESoc Learn into JSON data. By allowing for the definition of content schema with automatically-generated type definitions, CSESoc Learn is able to support a wide variety of content types with differing layouts. 
 
@@ -23,5 +23,5 @@ Many blogs and documentation sites have Algolia Search installed to improve UX a
 ### Ergonomic content creation workflow
 CSESoc Learn uses MDX for content creation. A simple syntax which extends to GitHub Flavored Markdown allows creators to focus on what they do best. Next.js + Contentlayer enables creators to preview their changes live on the site as they write, ensuring that what they see is what they get.
 
-## The team
+## The team 🤲
 The development of CSESoc Learn is led by CSESoc Education. ❤️
