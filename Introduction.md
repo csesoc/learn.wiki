@@ -18,7 +18,7 @@ Contentlayer transforms content on CSESoc Learn into JSON data. By allowing for 
 Delightful UI/UX starts with an excellent design system. CSESoc Learn has its own carefully thought-out design system with tokens and component primitives, allowing for a cohesive experience throughout the platform and accelerating development for technical contributors.
 
 ### Spotlight-style search via Stork
-Many blogs and documentation sites have Algolia Search installed to improve UX and enable discovery. CSESoc Learn implements this via Stork, a local search library powered by WebAssembly. Search on CSESoc Learn is available globally via Command + K.
+Many blogs and documentation sites have Algolia Search installed to improve UX and enable discovery. CSESoc Learn implements this via Stork, a local search library powered by WebAssembly. Search on CSESoc Learn is available globally via `Command + K`.
 
 ### Ergonomic content creation workflow
 CSESoc Learn uses MDX for content creation. A simple syntax which extends to GitHub Flavored Markdown allows creators to focus on what they do best. Next.js + Contentlayer enables creators to preview their changes live on the site as they write, ensuring that what they see is what they get.
