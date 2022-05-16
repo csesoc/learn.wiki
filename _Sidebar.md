@@ -1,7 +1,7 @@
 # CSESoc Learn
 
 ## Overview
-- Introduction
+- [Introduction](https://github.com/csesoc/learning-platform/wiki/Introduction)
 - Getting started
 - Architecture
 
