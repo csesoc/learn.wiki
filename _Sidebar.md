@@ -3,7 +3,7 @@
 ## Overview
 - [Introduction](https://github.com/csesoc/learning-platform/wiki/Introduction)
 - [Getting started](https://github.com/csesoc/learning-platform/wiki/Getting-started)
-- Architecture
+- [Architecture](https://github.com/csesoc/learning-platform/wiki/Architecture)
 
 ## Process
 - Values
